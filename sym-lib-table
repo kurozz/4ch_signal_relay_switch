@@ -1,0 +1,4 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "dsp_prologic_switch-rescue")(type "KiCad")(uri "${KIPRJMOD}/dsp_prologic_switch-rescue.kicad_sym")(options "")(descr ""))
+)
